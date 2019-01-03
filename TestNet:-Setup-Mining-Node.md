@@ -12,3 +12,5 @@ The `flowchain-cli` command line tool aims to get you started with Flowchain Hyb
 $ npm install -g flowchain-cli
 $ flowchain hybrid
 ```
+
+Please use [Testnet Page](https://flowchain.co/testnet.html) to see the results.
