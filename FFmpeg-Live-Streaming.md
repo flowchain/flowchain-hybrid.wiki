@@ -1,6 +1,5 @@
 # Streamming with  FFmpeg
-![](https://i.imgur.com/8slbRDBs.png)
-
+![](https://i.imgur.com/8slbRDBh.png)
 ## Mac
 
 Video capture (qtkit or avfoundation):
